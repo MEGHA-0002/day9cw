@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+</head>
+<body>
+    <h1>Student List</h1>
+    <ul>
+        {% for name in students %}
+            <li>
+                {{ name }}
+                <!-- pass name through URL -->
+                <a href="{% url 'student-result' name=name %}">View Result</a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
